@@ -1,0 +1,9 @@
+{
+    "name": "siddh/crm",
+    "require-dev": {
+        "dompdf/dompdf": "^3.1"
+    },
+    "require": {
+        "phpmailer/phpmailer": "^7.0"
+    }
+}
